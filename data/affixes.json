@@ -1,0 +1,41 @@
+
+{
+  "subject": {
+    "a": "3SG",
+    "wa": "2PL",
+    "ni": "1SG",
+    "tu": "1PL"
+  },
+  "tense": {
+    "li": "PST",
+    "na": "PRS",
+    "ta": "FUT"
+  },
+  "object": {
+    "m": "3SG.OBJ",
+    "wa": "2PL.OBJ",
+    "ni": "1SG.OBJ"
+  },
+  "verb_roots": {
+    "pend": "love",
+    "som": "read",
+    "chez": "play"
+  },
+  "final_vowels": {
+    "a": "FV"
+  },
+  "noun_prefixes": {
+    "vi": "8",
+    "wa": "2",
+    "ki": "7",
+    "mi": "4"
+  },
+  "noun_stems": {
+    "tabu": "book",
+    "toto": "child",
+    "tu": "tree"
+  },
+  "function_words": {
+    "leo": ["today", "ADV"]
+  }
+}
